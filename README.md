@@ -1,8 +1,8 @@
 # Izriel Bingaman
 
-ICU nurse. Dark-fantasy author. Solo builder of **Deathhollow**, a dark-fantasy action RPG in Godot 4.8 Forward+.
+ICU night-shift nurse. Dark-fantasy author. Solo director of **Deathhollow**.
 
-I direct the work. Grok Bot and Astra build it. The bar is Mortal Shell 2, Elden Ring, and Diablo 4.
+I set the look and the bar, and I cut what misses. Grok Bot and Astra build. The bar is Mortal Shell 2, Elden Ring, and Diablo 4.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/main/docs/screenshots/wave4b/01_title_screen_3d_vista.png" alt="Deathhollow title screen: live 3D storm-swept Gothic castle under a full moon" width="100%">
@@ -23,12 +23,29 @@ I direct the work. Grok Bot and Astra build it. The bar is Mortal Shell 2, Elden
 
 ## Deathhollow
 
-A solo dark-fantasy ARPG. Latest public frames are the Forward+ world pass: a live 3D storm title, the Gothic bridge, Ashford as the starting hamlet, and the forged-iron HUD.
+A dark-fantasy 3D action RPG in Godot 4.8 Forward+. Storm light, wet stone, and a world that feels carved rather than laid flat. The public browser page is an earlier web export. The frames above are the newer desktop Forward+ pass.
 
 - **[Deathhollow on GitHub](https://github.com/izrielevan-create/deathhollow-play)**
-- **[Play the browser build](https://izrielevan-create.github.io/deathhollow-play/)** — the earlier web export
-- **[@izriel100k on X](https://x.com/izriel100k)**
+- **[Earlier browser build](https://izrielevan-create.github.io/deathhollow-play/)**
 
-## How it gets built
+## Also here
 
-Night-shift ICU work, then the game. I set the look, reject what misses, and keep Grok Bot and Astra on the next pass: environments, Forward+ lighting, the iron UI, and frame-by-frame visual checks.
+- **[Genghis Pet](https://github.com/izrielevan-create/genghis-desk-buddy)**: a 3D desktop companion for Windows, with offline voice.
+- **[Mio](https://github.com/izrielevan-create/mio)**: an Android avatar-companion engine built with Grok. Chat, voice, memory, lip-sync.
+- **[Ao: Shades of Death](https://github.com/izrielevan-create/ao-shades-of-death-client)**: an earlier old-school MMO client for the world of Ao. Pre-alpha.
+
+## Writing
+
+Dark fantasy, cozy grimdark. Hollowtide, and the world of Ao.
+
+- **[cozygrimdark.com](https://www.cozygrimdark.com)**
+
+## Stack
+
+- Godot 4.8, Forward+
+- Blender
+- AI-assisted pipeline: I direct, Grok Bot and Astra build, and every pass is checked frame by frame
+
+## Find me
+
+**[@izriel100k on X](https://x.com/izriel100k)**
